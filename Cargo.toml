@@ -47,7 +47,7 @@ thiserror = "2.0.20"
 
 [dev-dependencies]
 rstest = "0.28.0"
-approx = "0.5.1"
+approx = "0.7.0"
 plotters = "0.3.7"
 plotters-arrows = "0.1.0"
 criterion = { version = "0.8.2", features = ["html_reports"] }
